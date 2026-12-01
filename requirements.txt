@@ -1,2 +1,2 @@
-cloudflare==5.10.0
+cloudflare==5.11.0
 requests==2.34.2
